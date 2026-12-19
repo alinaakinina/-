@@ -1,0 +1,309 @@
+{
+  "branches": {
+    "1": {
+      "id": 1,
+      "name": "Филиал «Центральный»",
+      "address": "г. Красноярск, ул. Мира 10",
+      "phone": "8(391)200-10-10"
+    },
+    "2": {
+      "id": 2,
+      "name": "Филиал «Северный»",
+      "address": "г. Красноярск, ул. Ленина 25",
+      "phone": "8(391)200-20-20"
+    },
+    "3": {
+      "id": 3,
+      "name": "Филиал «Академгородок»",
+      "address": "г. Красноярск, пр. Свободный 79",
+      "phone": "8(391)200-30-30"
+    },
+    "4": {
+      "id": 4,
+      "name": "Филиал «Солнечный»",
+      "address": "г. Красноярск, ул. 60 лет Октября 90",
+      "phone": "8(391)200-40-40"
+    }
+  },
+  "insurance_types": {
+    "1": {
+      "id": 1,
+      "name": "Страхование автотранспорта от угона",
+      "tariff": 5.0,
+      "commission": 10.0
+    },
+    "2": {
+      "id": 2,
+      "name": "Страхование домашнего имущества",
+      "tariff": 3.0,
+      "commission": 8.0
+    },
+    "3": {
+      "id": 3,
+      "name": "Добровольное медицинское страхование",
+      "tariff": 4.0,
+      "commission": 12.0
+    },
+    "4": {
+      "id": 4,
+      "name": "Страхование жизни",
+      "tariff": 6.0,
+      "commission": 15.0
+    },
+    "5": {
+      "id": 5,
+      "name": "Страхование от несчастных случаев",
+      "tariff": 2.5,
+      "commission": 9.0
+    },
+    "6": {
+      "id": 6,
+      "name": "Страхование гражданской ответственности",
+      "tariff": 3.5,
+      "commission": 11.0
+    }
+  },
+  "agents": {
+    "1": {
+      "id": 1,
+      "last_name": "Иванов",
+      "first_name": "Иван",
+      "patronymic": "Иванович",
+      "address": "ул. Кирова 1",
+      "phone": "89001112233",
+      "branch_id": 1
+    },
+    "2": {
+      "id": 2,
+      "last_name": "Петрова",
+      "first_name": "Мария",
+      "patronymic": "Сергеевна",
+      "address": "ул. Мира 5",
+      "phone": "89002223344",
+      "branch_id": 1
+    },
+    "3": {
+      "id": 3,
+      "last_name": "Сидоров",
+      "first_name": "Олег",
+      "patronymic": "Павлович",
+      "address": "ул. Гагарина 7",
+      "phone": "89003334455",
+      "branch_id": 2
+    },
+    "4": {
+      "id": 4,
+      "last_name": "Кузнецова",
+      "first_name": "Елена",
+      "patronymic": "Владимировна",
+      "address": "пр. Свободный 79",
+      "phone": "89004445566",
+      "branch_id": 3
+    },
+    "5": {
+      "id": 5,
+      "last_name": "Морозов",
+      "first_name": "Дмитрий",
+      "patronymic": "Александрович",
+      "address": "ул. 60 лет Октября 12",
+      "phone": "89005556677",
+      "branch_id": 4
+    },
+    "6": {
+      "id": 6,
+      "last_name": "Волкова",
+      "first_name": "Ольга",
+      "patronymic": "Николаевна",
+      "address": "ул. Партизана Железняка 8",
+      "phone": "89006667788",
+      "branch_id": 2
+    }
+  },
+  "clients": {
+    "1": {
+      "id": 1,
+      "last_name": "Смирнов",
+      "first_name": "Алексей",
+      "patronymic": "Петрович",
+      "address": "ул. Ленина 10",
+      "phone": "89004445566"
+    },
+    "2": {
+      "id": 2,
+      "last_name": "Козлова",
+      "first_name": "Анна",
+      "patronymic": "Дмитриевна",
+      "address": "ул. Свободы 3",
+      "phone": "89005556677"
+    },
+    "3": {
+      "id": 3,
+      "last_name": "Новиков",
+      "first_name": "Сергей",
+      "patronymic": "Игоревич",
+      "address": "пр. Мира 100",
+      "phone": "89006667788"
+    },
+    "4": {
+      "id": 4,
+      "last_name": "Фёдорова",
+      "first_name": "Екатерина",
+      "patronymic": "Андреевна",
+      "address": "ул. Академгородок 15",
+      "phone": "89007778899"
+    },
+    "5": {
+      "id": 5,
+      "last_name": "Григорьев",
+      "first_name": "Павел",
+      "patronymic": "Сергеевич",
+      "address": "ул. Солнечная 22",
+      "phone": "89008889900"
+    },
+    "100": {
+      "id": "100",
+      "last_name": "Тестов",
+      "first_name": "Тест",
+      "patronymic": "Тестович",
+      "address": "ул. Тестовая 1",
+      "phone": "89001234567"
+    }
+  },
+  "contracts": [
+    {
+      "id": 1,
+      "date": "15.01.2026",
+      "client_id": 1,
+      "agent_id": 1,
+      "branch_id": 1,
+      "insurance_type_id": 1,
+      "sum_insured": 500000,
+      "tariff": 5.0,
+      "payment": 25000,
+      "commission": 2500
+    },
+    {
+      "id": 2,
+      "date": "20.01.2026",
+      "client_id": 2,
+      "agent_id": 2,
+      "branch_id": 1,
+      "insurance_type_id": 2,
+      "sum_insured": 300000,
+      "tariff": 3.0,
+      "payment": 9000,
+      "commission": 720
+    },
+    {
+      "id": 3,
+      "date": "25.01.2026",
+      "client_id": 3,
+      "agent_id": 3,
+      "branch_id": 2,
+      "insurance_type_id": 3,
+      "sum_insured": 200000,
+      "tariff": 4.0,
+      "payment": 8000,
+      "commission": 960
+    },
+    {
+      "id": 4,
+      "date": "01.02.2026",
+      "client_id": 4,
+      "agent_id": 4,
+      "branch_id": 3,
+      "insurance_type_id": 1,
+      "sum_insured": 700000,
+      "tariff": 5.0,
+      "payment": 35000,
+      "commission": 3500
+    },
+    {
+      "id": 5,
+      "date": "05.02.2026",
+      "client_id": 5,
+      "agent_id": 5,
+      "branch_id": 4,
+      "insurance_type_id": 2,
+      "sum_insured": 400000,
+      "tariff": 3.0,
+      "payment": 12000,
+      "commission": 960
+    },
+    {
+      "id": 6,
+      "date": "10.02.2026",
+      "client_id": 1,
+      "agent_id": 6,
+      "branch_id": 2,
+      "insurance_type_id": 4,
+      "sum_insured": 1000000,
+      "tariff": 6.0,
+      "payment": 60000,
+      "commission": 9000
+    },
+    {
+      "id": 7,
+      "date": "12.02.2026",
+      "client_id": 2,
+      "agent_id": 1,
+      "branch_id": 1,
+      "insurance_type_id": 5,
+      "sum_insured": 150000,
+      "tariff": 2.5,
+      "payment": 3750,
+      "commission": 337.5
+    },
+    {
+      "id": 8,
+      "date": "14.02.2026",
+      "client_id": 3,
+      "agent_id": 4,
+      "branch_id": 3,
+      "insurance_type_id": 6,
+      "sum_insured": 250000,
+      "tariff": 3.5,
+      "payment": 8750,
+      "commission": 962.5
+    },
+    {
+      "id": 9,
+      "date": "16.02.2026",
+      "client_id": 4,
+      "agent_id": 2,
+      "branch_id": 1,
+      "insurance_type_id": 3,
+      "sum_insured": 350000,
+      "tariff": 4.0,
+      "payment": 14000,
+      "commission": 1680
+    },
+    {
+      "id": 10,
+      "date": "18.02.2026",
+      "client_id": 5,
+      "agent_id": 3,
+      "branch_id": 2,
+      "insurance_type_id": 1,
+      "sum_insured": 600000,
+      "tariff": 5.0,
+      "payment": 30000,
+      "commission": 3000
+    }
+  ],
+  "next_ids": {
+    "branch": 5,
+    "type": 7,
+    "agent": 7,
+    "client": 101,
+    "contract": 11
+  },
+  "export_info": {
+    "created_at": "01.11.2026 00:02:52",
+    "version": "1.1",
+    "source": "Система страховой компании"
+  },
+  "settings": {
+    "theme": "Зелёная (по умолчанию)"
+  }
+}
